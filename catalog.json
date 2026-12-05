@@ -1,14 +1,8 @@
 [
   {
-    "name": "Калькулятор",
-    "description": "Простой калькулятор для повседневных задач",
-    "url": "https://raw.githubusercontent.com/username/mha-catalog/main/calc.ma",
-    "type": "ma"
-  },
-  {
-    "name": "Заметки",
-    "description": "Быстрые заметки с автосохранением",
-    "url": "https://raw.githubusercontent.com/username/mha-catalog/main/notes.xdc",
-    "type": "xdc"
+    "name": "Мои Заметки",
+    "description": "Блокнот с автосохранением записей",
+    "url": "ВСТАВЬТЕ_СЮДА_ВАШУ_RAW_ССЫЛКУ_НА_NOTES.HTML",
+    "type": "html"
   }
 ]
