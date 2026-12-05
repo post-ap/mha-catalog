@@ -2,7 +2,7 @@
   {
     "name": "Мои Заметки",
     "description": "Блокнот с автосохранением записей",
-    "url": "ВСТАВЬТЕ_СЮДА_ВАШУ_RAW_ССЫЛКУ_НА_NOTES.HTML",
+    "url": "https://raw.githubusercontent.com/post-ap/mha-catalog/refs/heads/main/notes.html",
     "type": "html"
   }
 ]
