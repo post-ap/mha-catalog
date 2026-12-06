@@ -3,7 +3,7 @@
     "name": "Мои Заметки",
     "description": "Блокнот с автосохранением записей",
     "url": "https://raw.githubusercontent.com/post-ap/mha-catalog/refs/heads/main/notes.html",
-    "type": "html"
-    
+    "type": "html",
+    "popular": true
   }
 ]
